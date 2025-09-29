@@ -1,0 +1,55 @@
+   body {
+      transition: all 0.3s ease;   
+    }
+    #themeChanger {
+      font-size: 15px;
+      cursor: pointer;
+    }
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.mainCont{  
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    
+}
+.list-cont{
+
+    width: 100%;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+.label-cont{
+     width: 100%;
+    border: 1px solid #cccccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+   padding: 10px;
+   margin-left: 5px;
+   border-radius: 10px;
+}
+
+.delBtn{
+    padding: 10px;
+    border: none;
+    background-color: transparent;
+}
+.delBtn:focus{
+    outline: none;
+     
+}
